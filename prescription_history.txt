@@ -1,0 +1,8 @@
+Prescription History
+
+Medicine             Dosage     Quantity   Issue Date      Price ($)  Doctor              
+---------------------------------------------------------------------------------------------
+Aspirin              2 tables per week 3          04/30/2025      $5.40      Hassan Al-Fars      
+Atorvastatin         4 tables per day every 6 hours 3          04/30/2025      $13.80     Sarah Al-Qahtani    
+Metformin            3 time per day 3          04/30/2025      $13.20     Hassan Al-Fars      
+Antibiotic X         1 tablet daily 15         03/14/2025      $100.00    Hassan Al-Fars      
